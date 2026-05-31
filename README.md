@@ -1,21 +1,27 @@
 # BookTracker
+A CLI tool built with ELixir for managing a personal reading list. 
 
-**TODO: Add description**
+## Features
+- Add books with title, author and reading status
+- List all books in your collection
+- Find a book by title
+- Update reading status (unread/read)
+- Rate books 1-5 after reading
+- Filter books by read or unread status
 
-## Installation
+## Tech Stack
+- Elixir
+- JSON (JSON parsing)
+- ExUnit (testing)
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `book_tracker` to your list of dependencies in `mix.exs`:
+## Running the project
+- mix deps.get
+- iex.bat -S mix
 
-```elixir
-def deps do
-  [
-    {:book_tracker, "~> 0.1.0"}
-  ]
-end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/book_tracker>.
-
+## Example Usage
+BookTracker.add("TITLE", "AUTHOR") 
+BookTracker.list()
+BookTracker.find_title("TITLE")
+BookTracker.update_status("TITLE", "read")
+BookTracker.rate("TITLE", 5)
+BookTracker.list_by_status("read")
