@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Mokumokuren",
+    "rating": 5,
+    "status": "read",
+    "title": "The Summer Hikaru Died 1"
+  },
+  {
+    "author": "Frank Herbert",
+    "rating": 2,
+    "status": "read",
+    "title": "Dune"
+  },
+  {
+    "author": "J.R.R. Tolkien",
+    "rating": null,
+    "status": "read",
+    "title": "The Hobbit"
+  },
+  {
+    "author": "George Orwell",
+    "rating": 5,
+    "status": "read",
+    "title": "1984"
+  },
+  {
+    "author": "Coco Mellors",
+    "rating": 4.5,
+    "status": "read",
+    "title": "Blue Sisters"
+  },
+  {
+    "author": "Bryan Lee O'Malley",
+    "rating": 5,
+    "status": "read",
+    "title": "Scott Pilgrim"
+  },
+  {
+    "author": "Jother Mondahara",
+    "rating": null,
+    "status": "unread",
+    "title": "The Adventures of Budon"
+  },
+  {
+    "author": "Deonathan",
+    "rating": null,
+    "status": "unread",
+    "title": "Hoshi: From Trash to Treasure"
+  },
+  {
+    "author": "Blaze Montoya",
+    "rating": null,
+    "status": "unread",
+    "title": "Lovers: My side of the story"
+  }
+]
